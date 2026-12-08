@@ -16,3 +16,10 @@
 local.properties
 .env
 debug.keystore
+.env
+.env.*
+**/.env
+**/.env.*
+app/android/local.properties
+*.jks
+*.keystore
