@@ -1,0 +1,41 @@
+# General
+*.iml
+.DS_Store
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android / Gradle
+.gradle/
+.kotlin/
+local.properties
+app/android/local.properties
+app/android/build/
+*.jks
+*.keystore
+debug.keystore
+.cxx/
+.externalNativeBuild/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment files - keep example templates
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Development certificates and keys
+tools/mitm_ca.pem
+tools/mitm_ca_key.pem
+tools/.leaf_*
